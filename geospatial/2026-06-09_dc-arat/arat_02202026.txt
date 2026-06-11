@@ -1,0 +1,8 @@
+geopandas
+shapely
+fiona
+pyproj
+matplotlib
+contextily
+folium
+requests
